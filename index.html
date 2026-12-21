@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apology</title>
+
+<style>
+:root {
+    --heading-size: 50px;
+    --paragraph-size: 17px;
+    --box-width: 650px;
+    --box-padding: 40px;
+
+    /* Blue Archive Colors */
+    --blue: #45b9ed;
+    --dark-blue: #91e0ff;
+    --light-blue: #ffffff;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* SECTIONS */
+section {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#regret {
+    background-image: url("bluarc.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#redemption {
+    background-image: url(BG_View_Kivotos.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+/* TEXT BOX */
+.text-box {
+    width: 90%;
+    max-width: var(--box-width);
+    padding: var(--box-padding);
+    background: rgba(0, 20, 45, 0.75);
+    border: 1px solid rgba(130, 220, 255, 0.7);
+    border-radius: 15px;
+    box-shadow: 0 5px 25px #0005;
+    overflow-wrap: break-word;
+}
+
+h1 {
+    font-size: var(--heading-size);
+    margin-bottom: 15px;
+}
+
+.text-box p {
+    font-size: var(--paragraph-size);
+    line-height: 1.7;
+}
+
+/* BOTTOM FOOTER */
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    min-height: 75px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 10px 25px;
+
+    background: rgba(6, 130, 179, 0.331);
+    backdrop-filter: blur(12px);
+
+    border-top: 2px solid var(--blue);
+    box-shadow: 0 -4px 20px rgba(250, 253, 255, 0.2);
+
+    z-index: 1000;
+}
+
+/* FOOTER TITLE */
+.footer-title {
+    color: var(--dark-blue);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* FOOTER CONTROLS */
+.footer-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* GENERAL BUTTON */
+.footer button {
+    border: 1px solid var(--blue);
+    background: white;
+    color: var(--dark-blue);
+
+    height: 42px;
+    min-width: 42px;
+    padding: 0 12px;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.footer button:hover {
+    background: var(--blue);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.footer button:active {
+    transform: scale(0.92);
+}
+
+/* FONT BUTTONS */
+.font-controls {
+    display: flex;
+    gap: 6px;
+}
+
+/* SCROLL BUTTONS */
+.scroll-controls {
+    display: flex;
+    gap: 6px;
+}
+
+.scroll-controls button {
+    font-size: 21px;
+}
+
+/* FOOTER DIVIDER */
+.footer-divider {
+    width: 1px;
+    height: 35px;
+    background: #80cfee;
+    margin: 0 10px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+    :root {
+        --heading-size: 35px;
+        --paragraph-size: 15px;
+        --box-padding: 25px;
+    }
+
+    .text-box {
+        width: 95%;
+    }
+
+    .footer {
+        min-height: 65px;
+        padding: 8px 12px;
+    }
+
+    .footer-title {
+        display: none;
+    }
+
+    .footer-controls {
+        width: 100%;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .footer button {
+        height: 40px;
+        min-width: 40px;
+        padding: 0 10px;
+        font-size: 14px;
+    }
+
+    .scroll-controls button {
+        font-size: 19px;
+    }
+
+    .footer-divider {
+        margin: 0 5px;
+        height: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SECTION 1 -->
+<section id="regret">
+
+    <div class="text-box">
+
+        <h1>Apologize</h1>
+
+        <p>
+            i apologize for the mistake i made last night/evening.
+            i didn't mean to hurt your feeling or making fun of your mother,
+            and im sorry that i also didn't think further about
+            how much it would offend you. i should have thought twice
+            before saying it. i don't expect your forgiveness,
+            but if you do forgive me, thank you so much. and again,
+             i deeply sorry for what i have done
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SECTION 2 -->
+<section id="redemption">
+
+    <div class="text-box">
+
+        <h1>punishment</h1>
+
+        <p>
+            im sure apologize isnt enough, so that why i make this one here but with also some condition.
+            ill do whatever that is as long as its still possible to me like dont do something for month,
+            or do anything you said to me for month (just dont make it impossible please).
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- BLUE ARCHIVE FOOTER -->
+<footer class="footer">
+
+    <!-- FOOTER TITLE -->
+    <div class="footer-title">
+        ADJUSTION // UI
+    </div>
+
+
+    <div class="footer-controls">
+
+        <!-- FONT CONTROLS -->
+        <div class="font-controls">
+
+            <button onclick="changeFontSize(-1)" title="Decrease Font">
+                A-
+            </button>
+
+            <button onclick="changeFontSize(1)" title="Increase Font">
+                A+
+            </button>
+
+            <button onclick="resetFontSize()" title="Reset Font">
+                ↺
+            </button>
+
+        </div>
+
+
+        <div class="footer-divider"></div>
+
+
+        <!-- SCROLL CONTROLS -->
+        <div class="scroll-controls">
+
+            <button onclick="scrollPage(-1)" title="Scroll Up">
+                ↑
+            </button>
+
+            <button onclick="scrollPage(1)" title="Scroll Down">
+                ↓
+            </button>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script>
+
+/* SCROLL FUNCTION */
+function scrollPage(direction) {
+
+    const sections = document.querySelectorAll("section");
+
+    let current = 0;
+
+    sections.forEach((section, index) => {
+
+        const position = section.getBoundingClientRect().top;
+
+        if (position <= window.innerHeight / 2) {
+            current = index;
+        }
+
+    });
+
+    let next = current + direction;
+
+    next = Math.max(0, Math.min(next, sections.length - 1));
+
+    sections[next].scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+
+/* FONT SIZE FUNCTION */
+let fontSize = 17;
+
+function changeFontSize(amount) {
+
+    fontSize += amount;
+
+    fontSize = Math.max(12, Math.min(fontSize, 35));
+
+    document.documentElement.style.setProperty(
+        "--paragraph-size",
+        fontSize + "px"
+    );
+
+}
+
+
+/* RESET FONT SIZE */
+function resetFontSize() {
+
+    fontSize = 17;
+
+    document.documentElement.style.setProperty(
+        "--paragraph-size",
+        fontSize + "px"
+    );
+
+}
+
+</script>
+
+</body>
+</html>
